@@ -1,5 +1,11 @@
 # H-01 · Autonomous science
 
+[Quantum lab](https://github.com/alvarovillalbaa/quantum) · [Study results](https://github.com/alvarovillalbaa/quantum/blob/main/docs/synthesis/findings.md)
+
+The methods comparison uses the [network scheduler](https://github.com/alvarovillalbaa/quantum-network-optimization) as its search task.
+
+Run `python3.12 -B -m unittest discover -s tests/unit` from this repository for its unit tests.
+
 Does passing a finding to another search procedure improve validation
 performance at a fixed number of observations? The first experiment
 [replays policy searches](science.py) over a complete table of simulated
